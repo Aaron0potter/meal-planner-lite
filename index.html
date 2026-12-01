@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meal Planner Lite</title>
+<style>
+body{font-family:Arial;background:#fff7ed;padding:25px}
+main{max-width:500px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,select,button{padding:11px;margin:7px 0;box-sizing:border-box}
+input,select{width:100%}
+button{background:#ea580c;color:white;border:0;border-radius:5px;cursor:pointer}
+li{padding:12px;background:#ffedd5;margin:10px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Meal Planner Lite</h1>
+<input id="meal" placeholder="Enter meal name">
+<select id="day">
+<option>Monday</option><option>Tuesday</option>
+<option>Wednesday</option><option>Thursday</option>
+<option>Friday</option><option>Saturday</option>
+<option>Sunday</option>
+</select>
+<button id="add">Add Meal</button>
+<ul id="list"></ul>
+</main>
+<script>
+const meal=document.getElementById("meal");
+const day=document.getElementById("day");
+const list=document.getElementById("list");
+let meals=JSON.parse(localStorage.getItem("mealPlan")||"[]");
+
+function save(){
+localStorage.setItem("mealPlan",JSON.stringify(meals));
+render();
+}
+function render(){
+list.innerHTML="";
+meals.forEach((item,index)=>{
+const li=document.createElement("li");
+li.textContent=item.day+" — "+item.name+" ";
+const btn=document.createElement("button");
+btn.textContent="Remove";
+btn.onclick=()=>{
+meals.splice(index,1);
+save();
+};
+li.append(btn);
+list.append(li);
+});
+}
+document.getElementById("add").onclick=()=>{
+const name=meal.value.trim();
+if(!name)return;
+meals.push({name,day:day.value});
+meal.value="";
+save();
+};
+render();
+</script>
+</main>
+</body>
+</html>
