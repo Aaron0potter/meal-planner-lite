@@ -12,3 +12,5 @@ A simple application for planning daily meals.
 To make daily meal planning easier.
 ## Usage
 Add meals to your daily plan and organize your food schedule.
+## Example
+Plan breakfast, lunch, and dinner for Monday.
