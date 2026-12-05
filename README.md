@@ -14,3 +14,5 @@ To make daily meal planning easier.
 Add meals to your daily plan and organize your food schedule.
 ## Example
 Plan breakfast, lunch, and dinner for Monday.
+## Project Goals
+Reduce the effort required to plan daily meals.
