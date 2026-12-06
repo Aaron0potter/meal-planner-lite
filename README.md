@@ -16,3 +16,6 @@ Add meals to your daily plan and organize your food schedule.
 Plan breakfast, lunch, and dinner for Monday.
 ## Project Goals
 Reduce the effort required to plan daily meals.
+## Key Benefits
+- Organized meal schedules
+- Easier daily food planning
