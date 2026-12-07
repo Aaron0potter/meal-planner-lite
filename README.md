@@ -19,3 +19,5 @@ Reduce the effort required to plan daily meals.
 ## Key Benefits
 - Organized meal schedules
 - Easier daily food planning
+## Future Improvements
+- Add customizable meal categories.
