@@ -21,3 +21,5 @@ Reduce the effort required to plan daily meals.
 - Easier daily food planning
 ## Future Improvements
 - Add customizable meal categories.
+## Usage Tips
+Plan meals according to available ingredients.
