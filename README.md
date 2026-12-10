@@ -23,3 +23,5 @@ Reduce the effort required to plan daily meals.
 - Add customizable meal categories.
 ## Usage Tips
 Plan meals according to available ingredients.
+## Testing Checklist
+- [ ] Check whether meal entries can be updated correctly.
